@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Unidad Educativa Ingavi – Sistema de Información Institucional</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fas fa-map-marker-alt"></i> Av. Ingavi, La Paz – Bolivia</span>
+      <span><i class="fas fa-phone"></i> (591-2) 2XXXXXX</span>
+      <span><i class="fas fa-envelope"></i> contacto@ue-ingavi.edu.bo</span>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <div class="brand-logo">
+          <span class="logo-shield"><i class="fas fa-graduation-cap"></i></span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">U.E. INGAVI</span>
+          <span class="brand-sub">Sistema de Información Institucional</span>
+        </div>
+      </div>
+      <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#noticias" class="nav-link">Noticias</a></li>
+        <li><a href="#documentos" class="nav-link">Documentos</a></li>
+        <li><a href="#cronograma" class="nav-link">Cronograma</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        <li><a href="admin/login.html" class="nav-btn"><i class="fas fa-lock"></i> Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow animate-in delay-1">Unidad Educativa Ingavi · La Paz, Bolivia</p>
+      <h1 class="hero-title animate-in delay-2">Formando el <span class="accent">Futuro</span><br/>de Bolivia</h1>
+      <p class="hero-desc animate-in delay-3">Plataforma oficial de información académica y administrativa para estudiantes, padres de familia y personal docente.</p>
+      <div class="hero-btns animate-in delay-4">
+        <a href="#noticias" class="btn btn-primary">Ver Noticias <i class="fas fa-arrow-right"></i></a>
+        <a href="#documentos" class="btn btn-outline">Descargar Formularios</a>
+      </div>
+    </div>
+    <div class="hero-stats animate-in delay-5">
+      <div class="stat"><span class="stat-num">1,200+</span><span class="stat-label">Estudiantes</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">60+</span><span class="stat-label">Docentes</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">45</span><span class="stat-label">Años de servicio</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">Niveles educativos</span></div>
+    </div>
+  </section>
+
+  <!-- MÓDULOS / SERVICIOS -->
+  <section class="modules" id="nosotros">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">¿Qué encontrarás aquí?</p>
+        <h2 class="section-title">Servicios Institucionales</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="modules-grid">
+        <div class="module-card">
+          <div class="module-icon" style="--c:#1a56db"><i class="fas fa-bullhorn"></i></div>
+          <h3>Difusión Institucional</h3>
+          <p>Misión, visión, historia y organigrama oficial de la Unidad Educativa Ingavi.</p>
+          <a href="#nosotros" class="module-link">Conocer más <i class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="module-card">
+          <div class="module-icon" style="--c:#057a55"><i class="fas fa-folder-open"></i></div>
+          <h3>Repositorio Documental</h3>
+          <p>Descarga formularios de inscripción, reglamentos y listas de útiles en PDF.</p>
+          <a href="#documentos" class="module-link">Ver documentos <i class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="module-card">
+          <div class="module-icon" style="--c:#7e3af2"><i class="fas fa-calendar-alt"></i></div>
+          <h3>Cronograma Académico</h3>
+          <p>Consulta el calendario de actividades, exámenes y eventos extracurriculares.</p>
+          <a href="#cronograma" class="module-link">Ver cronograma <i class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="module-card">
+          <div class="module-icon" style="--c:#e3a008"><i class="fas fa-newspaper"></i></div>
+          <h3>Noticias y Avisos</h3>
+          <p>Mantente informado con comunicados oficiales, circulares y novedades.</p>
+          <a href="#noticias" class="module-link">Ver noticias <i class="fas fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISIÓN / VISIÓN -->
+  <section class="about-strip">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-eyebrow light">Quiénes somos</p>
+        <h2>Institución comprometida con la educación integral</h2>
+        <p>La Unidad Educativa Ingavi cuenta con décadas de trayectoria formando estudiantes con valores, competencias técnicas y visión ciudadana en el corazón de La Paz.</p>
+        <div class="about-items">
+          <div class="about-item"><i class="fas fa-check-circle"></i> Educación en valores y ética</div>
+          <div class="about-item"><i class="fas fa-check-circle"></i> Enfoque inclusivo e intercultural</div>
+          <div class="about-item"><i class="fas fa-check-circle"></i> Gestión administrativa transparente</div>
+          <div class="about-item"><i class="fas fa-check-circle"></i> Infraestructura moderna y equipada</div>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="about-card accent-blue">
+          <i class="fas fa-eye"></i>
+          <h4>Visión</h4>
+          <p>Ser una institución educativa modelo, reconocida por la calidad de su enseñanza y el impacto positivo en la comunidad boliviana.</p>
+        </div>
+        <div class="about-card accent-green">
+          <i class="fas fa-bullseye"></i>
+          <h4>Misión</h4>
+          <p>Formar ciudadanos íntegros, críticos y competentes, a través de una educación de calidad centrada en el estudiante y su entorno social.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTICIAS -->
+  <section class="news" id="noticias">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Mantente informado</p>
+        <h2 class="section-title">Noticias y Comunicados</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card featured">
+          <div class="news-img" style="background:linear-gradient(135deg,#1a56db,#0e3a9c)">
+            <i class="fas fa-calendar-check news-img-icon"></i>
+          </div>
+          <div class="news-body">
+            <span class="news-tag">Convocatoria</span>
+            <span class="news-date"><i class="far fa-calendar"></i> 20 Mayo, 2026</span>
+            <h3>Inscripciones Abiertas Gestión II/2026</h3>
+            <p>La Unidad Educativa Ingavi convoca a todas las familias interesadas en inscribir a sus hijos para la nueva gestión académica. Los formularios están disponibles en el repositorio.</p>
+            <a href="#" class="news-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-img" style="background:linear-gradient(135deg,#057a55,#034d36)">
+            <i class="fas fa-trophy news-img-icon"></i>
+          </div>
+          <div class="news-body">
+            <span class="news-tag green">Logro</span>
+            <span class="news-date"><i class="far fa-calendar"></i> 15 Mayo, 2026</span>
+            <h3>Olimpiada Matemática: Estudiantes clasifican a la final departamental</h3>
+            <p>Tres estudiantes de 6to curso representarán a la U.E. en la final departamental.</p>
+            <a href="#" class="news-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-img" style="background:linear-gradient(135deg,#7e3af2,#5521b5)">
+            <i class="fas fa-chalkboard-teacher news-img-icon"></i>
+          </div>
+          <div class="news-body">
+            <span class="news-tag purple">Académico</span>
+            <span class="news-date"><i class="far fa-calendar"></i> 10 Mayo, 2026</span>
+            <h3>Reunión de Padres de Familia – Gestión I/2026</h3>
+            <p>Se convoca a todos los padres y tutores a la reunión informativa del primer trimestre.</p>
+            <a href="#" class="news-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-img" style="background:linear-gradient(135deg,#e3a008,#9c6d00)">
+            <i class="fas fa-file-alt news-img-icon"></i>
+          </div>
+          <div class="news-body">
+            <span class="news-tag yellow">Comunicado</span>
+            <span class="news-date"><i class="far fa-calendar"></i> 5 Mayo, 2026</span>
+            <h3>Actualización del Reglamento Interno 2026</h3>
+            <p>Se publica la versión actualizada del reglamento estudiantil disponible para descarga.</p>
+            <a href="#" class="news-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="center-btn">
+        <a href="#" class="btn btn-secondary">Ver todas las noticias <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCUMENTOS -->
+  <section class="docs" id="documentos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Repositorio Oficial</p>
+        <h2 class="section-title">Documentos y Formularios</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="docs-grid">
+        <div class="doc-card">
+          <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <h4>Formulario de Inscripción 2026</h4>
+            <span>PDF · 248 KB · Actualizado: Mayo 2026</span>
+          </div>
+          <a href="#" class="doc-btn"><i class="fas fa-download"></i> Descargar</a>
+        </div>
+        <div class="doc-card">
+          <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <h4>Lista de Útiles por Nivel</h4>
+            <span>PDF · 183 KB · Actualizado: Febrero 2026</span>
+          </div>
+          <a href="#" class="doc-btn"><i class="fas fa-download"></i> Descargar</a>
+        </div>
+        <div class="doc-card">
+          <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <h4>Reglamento Interno Estudiantil</h4>
+            <span>PDF · 512 KB · Actualizado: Enero 2026</span>
+          </div>
+          <a href="#" class="doc-btn"><i class="fas fa-download"></i> Descargar</a>
+        </div>
+        <div class="doc-card">
+          <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <h4>Calendario Académico Oficial</h4>
+            <span>PDF · 95 KB · Actualizado: Enero 2026</span>
+          </div>
+          <a href="#" class="doc-btn"><i class="fas fa-download"></i> Descargar</a>
+        </div>
+        <div class="doc-card">
+          <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <h4>Requisitos para Trámite de Certificados</h4>
+            <span>PDF · 67 KB · Actualizado: Marzo 2026</span>
+          </div>
+          <a href="#" class="doc-btn"><i class="fas fa-download"></i> Descargar</a>
+        </div>
+        <div class="doc-card">
+          <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <h4>Plan de Estudios por Nivel</h4>
+            <span>PDF · 310 KB · Actualizado: Enero 2026</span>
+          </div>
+          <a href="#" class="doc-btn"><i class="fas fa-download"></i> Descargar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRONOGRAMA -->
+  <section class="schedule" id="cronograma">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Planifica con anticipación</p>
+        <h2 class="section-title">Cronograma de Actividades</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="schedule-list">
+        <div class="schedule-item upcoming">
+          <div class="schedule-date">
+            <span class="day">26</span>
+            <span class="month">MAY</span>
+          </div>
+          <div class="schedule-info">
+            <span class="sch-tag blue">Académico</span>
+            <h4>Inicio del 2do Trimestre – Gestión I/2026</h4>
+            <p><i class="fas fa-clock"></i> Todo el día &nbsp;|&nbsp; <i class="fas fa-building"></i> Todos los niveles</p>
+          </div>
+          <span class="sch-badge upcoming-badge">Próximo</span>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-date">
+            <span class="day">03</span>
+            <span class="month">JUN</span>
+          </div>
+          <div class="schedule-info">
+            <span class="sch-tag green">Evento</span>
+            <h4>Feria de Ciencias y Tecnología 2026</h4>
+            <p><i class="fas fa-clock"></i> 9:00 AM – 5:00 PM &nbsp;|&nbsp; <i class="fas fa-building"></i> Patio central</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-date">
+            <span class="day">15</span>
+            <span class="month">JUN</span>
+          </div>
+          <div class="schedule-info">
+            <span class="sch-tag purple">Examen</span>
+            <h4>Evaluaciones Parciales del 2do Trimestre</h4>
+            <p><i class="fas fa-clock"></i> Según horario de cada curso &nbsp;|&nbsp; <i class="fas fa-building"></i> Aulas regulares</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-date">
+            <span class="day">21</span>
+            <span class="month">JUN</span>
+          </div>
+          <div class="schedule-info">
+            <span class="sch-tag yellow">Feriado</span>
+            <h4>Año Nuevo Andino Amazónico – Asueto Nacional</h4>
+            <p><i class="fas fa-clock"></i> No hay clases &nbsp;|&nbsp; <i class="fas fa-building"></i> Toda la institución</p>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-date">
+            <span class="day">05</span>
+            <span class="month">JUL</span>
+          </div>
+          <div class="schedule-info">
+            <span class="sch-tag blue">Reunión</span>
+            <h4>Reunión General de Padres de Familia – 2do Trimestre</h4>
+            <p><i class="fas fa-clock"></i> 8:00 AM – 12:00 PM &nbsp;|&nbsp; <i class="fas fa-building"></i> Auditorio principal</p>
+          </div>
+        </div>
+      </div>
+      <div class="center-btn">
+        <a href="#" class="btn btn-secondary">Ver cronograma completo <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow light">¿Tienes alguna consulta?</p>
+        <h2>Ponte en Contacto con Nosotros</h2>
+        <p>Puedes escribirnos directamente y el área administrativa se comunicará contigo a la brevedad posible.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><strong>Dirección</strong><br/>Av. Ingavi s/n, La Paz, Bolivia</div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+            <div><strong>Teléfono</strong><br/>(591-2) 2XXXXXX</div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div><strong>Correo</strong><br/>contacto@ue-ingavi.edu.bo</div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <div><strong>Horario</strong><br/>Lun–Vie: 8:00 AM – 5:00 PM</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre completo</label>
+              <input type="text" placeholder="Ej: Juan Mamani" required/>
+            </div>
+            <div class="form-group">
+              <label>Teléfono / WhatsApp</label>
+              <input type="tel" placeholder="Ej: 72XXXXXX"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="tucorreo@ejemplo.com" required/>
+          </div>
+          <div class="form-group">
+            <label>Asunto</label>
+            <select>
+              <option value="">Selecciona un asunto...</option>
+              <option>Información de inscripción</option>
+              <option>Solicitud de documentos</option>
+              <option>Consulta académica</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea rows="4" placeholder="Escribe tu consulta aquí..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Enviar mensaje <i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none">
+          <i class="fas fa-check-circle"></i>
+          <h3>¡Mensaje enviado!</h3>
+          <p>Nos pondremos en contacto contigo pronto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo footer-logo"><i class="fas fa-graduation-cap"></i></div>
+        <p class="footer-brand-name">U.E. INGAVI</p>
+        <p class="footer-brand-desc">Sistema Oficial de Información Institucional. Toda la información académica y administrativa en un solo lugar.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#documentos">Documentos</a></li>
+          <li><a href="#cronograma">Cronograma</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h5>Documentos rápidos</h5>
+        <ul>
+          <li><a href="#">Formulario de Inscripción</a></li>
+          <li><a href="#">Lista de Útiles</a></li>
+          <li><a href="#">Reglamento Interno</a></li>
+          <li><a href="#">Calendario Académico</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h5>Contacto</h5>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Ingavi s/n, La Paz, Bolivia</p>
+        <p><i class="fas fa-phone"></i> (591-2) 2XXXXXX</p>
+        <p><i class="fas fa-envelope"></i> contacto@ue-ingavi.edu.bo</p>
+        <p><i class="fas fa-clock"></i> Lun–Vie: 8:00 AM – 5:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 Sistema de Información Institucional – U.E. Ingavi. Todos los derechos reservados.</span>
+        <span>Desarrollado con PHP + MySQL + Bootstrap</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#inicio" class="back-top" id="backTop"><i class="fas fa-arrow-up"></i></a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
