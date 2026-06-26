@@ -2,7 +2,7 @@
 // =====================================================
 // FUNCIONES DE AUTENTICACIÓN Y SEGURIDAD
 // =====================================================
-// TODO: Revisar la optimización de este archivo php
+
 require_once __DIR__ . '/config.php';
 
 function iniciarSesionSegura(): void {

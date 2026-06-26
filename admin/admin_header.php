@@ -1,5 +1,4 @@
 <?php
-// TODO: Revisar la optimización de este archivo php
 // admin/includes/admin_header.php
 // Variables esperadas: $pageTitle, $activeMenu
 $pageTitle  = $pageTitle  ?? 'Panel Admin';

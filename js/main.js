@@ -1,7 +1,7 @@
 // ============================================
 //   UE INGAVI – main.js
 // ============================================
-// TODO: Revisar la optimización de este archivo php
+
 document.addEventListener('DOMContentLoaded', () => {
 
   /* ---- NAVBAR: scroll shadow + active link ---- */

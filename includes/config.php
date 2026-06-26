@@ -3,7 +3,7 @@
 // CONFIGURACIÓN DE BASE DE DATOS - U.E. INGAVI
 // Ajusta estos valores según tu entorno XAMPP
 // =====================================================
-// TODO: Revisar la optimización de este archivo php
+
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'ue_ingavi');
 define('DB_USER', 'root');      // Usuario XAMPP por defecto
