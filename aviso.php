@@ -1,5 +1,4 @@
 <?php
-// TODO: Revisar la optimización de este archivo php
 require_once __DIR__ . '/includes/config.php';
 
 $db = getDB();

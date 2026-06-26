@@ -1,5 +1,4 @@
 <?php
-// TODO: Revisar la optimización de este archivo php
 // includes/header.php
 // Variables esperadas: $pageTitle (string), $activeNav (string)
 $pageTitle  = $pageTitle  ?? 'U.E. Ingavi';
