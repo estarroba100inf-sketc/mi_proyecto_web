@@ -2,7 +2,7 @@
 -- SISTEMA DE INFORMACIÓN WEB - U.E. INGAVI
 -- Base de datos MySQL
 -- =====================================================
-
+-- TODO: Revisar la optimización de este archivo php
 CREATE DATABASE IF NOT EXISTS ue_ingavi CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE ue_ingavi;
 

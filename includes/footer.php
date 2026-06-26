@@ -1,4 +1,6 @@
-<?php // includes/footer.php ?>
+<?php // includes/footer.php
+// TODO: Revisar la optimización de este archivo php
+?>
 
 <footer class="footer">
     <div class="container">
